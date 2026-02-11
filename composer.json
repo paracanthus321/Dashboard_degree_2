@@ -15,7 +15,11 @@
     },
     "require-dev": {
         "fakerphp/faker": "^1.23",
+<<<<<<< HEAD
         "laravel/boost": "^1.0",
+=======
+        "laravel/boost": "^2.1",
+>>>>>>> 698e5b3d1dcbfd0a6e3685dece1f5ad26f80bcf1
         "laravel/pail": "^1.2.2",
         "laravel/pint": "^1.24",
         "laravel/sail": "^1.41",

@@ -18,3 +18,8 @@ Route::post('/api/take-sample', function () {
     // Kirim perintah ke drone
     return response()->json(['message' => 'Command sent to drone']);
 });
+
+
+Route::get('/', function () {
+    return view('main');
+});

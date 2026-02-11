@@ -4,6 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
+<<<<<<< HEAD
     "content-hash": "e73d01acc2752670760e1c77db395900",
     "packages": [
         {
@@ -18,6 +19,22 @@
                 "type": "zip",
                 "url": "https://api.github.com/repos/brick/math/zipball/63422359a44b7f06cae63c3b429b59e8efcc0629",
                 "reference": "63422359a44b7f06cae63c3b429b59e8efcc0629",
+=======
+    "content-hash": "9ed7eeda37ced62897a86da77312ea35",
+    "packages": [
+        {
+            "name": "brick/math",
+            "version": "0.14.7",
+            "source": {
+                "type": "git",
+                "url": "https://github.com/brick/math.git",
+                "reference": "07ff363b16ef8aca9692bba3be9e73fe63f34e50"
+            },
+            "dist": {
+                "type": "zip",
+                "url": "https://api.github.com/repos/brick/math/zipball/07ff363b16ef8aca9692bba3be9e73fe63f34e50",
+                "reference": "07ff363b16ef8aca9692bba3be9e73fe63f34e50",
+>>>>>>> 698e5b3d1dcbfd0a6e3685dece1f5ad26f80bcf1
                 "shasum": ""
             },
             "require": {
@@ -56,7 +73,11 @@
             ],
             "support": {
                 "issues": "https://github.com/brick/math/issues",
+<<<<<<< HEAD
                 "source": "https://github.com/brick/math/tree/0.14.8"
+=======
+                "source": "https://github.com/brick/math/tree/0.14.7"
+>>>>>>> 698e5b3d1dcbfd0a6e3685dece1f5ad26f80bcf1
             },
             "funding": [
                 {
@@ -64,7 +85,11 @@
                     "type": "github"
                 }
             ],
+<<<<<<< HEAD
             "time": "2026-02-10T14:33:43+00:00"
+=======
+            "time": "2026-02-07T10:57:35+00:00"
+>>>>>>> 698e5b3d1dcbfd0a6e3685dece1f5ad26f80bcf1
         },
         {
             "name": "carbonphp/carbon-doctrine-types",
@@ -1054,6 +1079,7 @@
         },
         {
             "name": "laravel/framework",
+<<<<<<< HEAD
             "version": "v12.51.0",
             "source": {
                 "type": "git",
@@ -1064,6 +1090,18 @@
                 "type": "zip",
                 "url": "https://api.github.com/repos/laravel/framework/zipball/ce4de3feb211e47c4f959d309ccf8a2733b1bc16",
                 "reference": "ce4de3feb211e47c4f959d309ccf8a2733b1bc16",
+=======
+            "version": "v12.50.0",
+            "source": {
+                "type": "git",
+                "url": "https://github.com/laravel/framework.git",
+                "reference": "174ffed91d794a35a541a5eb7c3785a02a34aaba"
+            },
+            "dist": {
+                "type": "zip",
+                "url": "https://api.github.com/repos/laravel/framework/zipball/174ffed91d794a35a541a5eb7c3785a02a34aaba",
+                "reference": "174ffed91d794a35a541a5eb7c3785a02a34aaba",
+>>>>>>> 698e5b3d1dcbfd0a6e3685dece1f5ad26f80bcf1
                 "shasum": ""
             },
             "require": {
@@ -1272,6 +1310,7 @@
                 "issues": "https://github.com/laravel/framework/issues",
                 "source": "https://github.com/laravel/framework"
             },
+<<<<<<< HEAD
             "time": "2026-02-10T18:20:19+00:00"
         },
         {
@@ -1286,6 +1325,22 @@
                 "type": "zip",
                 "url": "https://api.github.com/repos/laravel/prompts/zipball/ed8c466571b37e977532fb2fd3c272c784d7050d",
                 "reference": "ed8c466571b37e977532fb2fd3c272c784d7050d",
+=======
+            "time": "2026-02-04T18:34:13+00:00"
+        },
+        {
+            "name": "laravel/prompts",
+            "version": "v0.3.12",
+            "source": {
+                "type": "git",
+                "url": "https://github.com/laravel/prompts.git",
+                "reference": "4861ded9003b7f8a158176a0b7666f74ee761be8"
+            },
+            "dist": {
+                "type": "zip",
+                "url": "https://api.github.com/repos/laravel/prompts/zipball/4861ded9003b7f8a158176a0b7666f74ee761be8",
+                "reference": "4861ded9003b7f8a158176a0b7666f74ee761be8",
+>>>>>>> 698e5b3d1dcbfd0a6e3685dece1f5ad26f80bcf1
                 "shasum": ""
             },
             "require": {
@@ -1329,9 +1384,15 @@
             "description": "Add beautiful and user-friendly forms to your command-line applications.",
             "support": {
                 "issues": "https://github.com/laravel/prompts/issues",
+<<<<<<< HEAD
                 "source": "https://github.com/laravel/prompts/tree/v0.3.13"
             },
             "time": "2026-02-06T12:17:10+00:00"
+=======
+                "source": "https://github.com/laravel/prompts/tree/v0.3.12"
+            },
+            "time": "2026-02-03T06:57:26+00:00"
+>>>>>>> 698e5b3d1dcbfd0a6e3685dece1f5ad26f80bcf1
         },
         {
             "name": "laravel/serializable-closure",
@@ -1396,6 +1457,7 @@
         },
         {
             "name": "laravel/tinker",
+<<<<<<< HEAD
             "version": "v2.11.1",
             "source": {
                 "type": "git",
@@ -1406,6 +1468,18 @@
                 "type": "zip",
                 "url": "https://api.github.com/repos/laravel/tinker/zipball/c9f80cc835649b5c1842898fb043f8cc098dd741",
                 "reference": "c9f80cc835649b5c1842898fb043f8cc098dd741",
+=======
+            "version": "v2.11.0",
+            "source": {
+                "type": "git",
+                "url": "https://github.com/laravel/tinker.git",
+                "reference": "3d34b97c9a1747a81a3fde90482c092bd8b66468"
+            },
+            "dist": {
+                "type": "zip",
+                "url": "https://api.github.com/repos/laravel/tinker/zipball/3d34b97c9a1747a81a3fde90482c092bd8b66468",
+                "reference": "3d34b97c9a1747a81a3fde90482c092bd8b66468",
+>>>>>>> 698e5b3d1dcbfd0a6e3685dece1f5ad26f80bcf1
                 "shasum": ""
             },
             "require": {
@@ -1456,9 +1530,15 @@
             ],
             "support": {
                 "issues": "https://github.com/laravel/tinker/issues",
+<<<<<<< HEAD
                 "source": "https://github.com/laravel/tinker/tree/v2.11.1"
             },
             "time": "2026-02-06T14:12:35+00:00"
+=======
+                "source": "https://github.com/laravel/tinker/tree/v2.11.0"
+            },
+            "time": "2025-12-19T19:16:45+00:00"
+>>>>>>> 698e5b3d1dcbfd0a6e3685dece1f5ad26f80bcf1
         },
         {
             "name": "league/commonmark",
@@ -6446,6 +6526,7 @@
         },
         {
             "name": "laravel/boost",
+<<<<<<< HEAD
             "version": "v1.0.18",
             "source": {
                 "type": "git",
@@ -6456,10 +6537,23 @@
                 "type": "zip",
                 "url": "https://api.github.com/repos/laravel/boost/zipball/df2a62b5864759ea8cce8a4b7575b657e9c7d4ab",
                 "reference": "df2a62b5864759ea8cce8a4b7575b657e9c7d4ab",
+=======
+            "version": "v2.1.1",
+            "source": {
+                "type": "git",
+                "url": "https://github.com/laravel/boost.git",
+                "reference": "1c7d6f44c96937a961056778b9143218b1183302"
+            },
+            "dist": {
+                "type": "zip",
+                "url": "https://api.github.com/repos/laravel/boost/zipball/1c7d6f44c96937a961056778b9143218b1183302",
+                "reference": "1c7d6f44c96937a961056778b9143218b1183302",
+>>>>>>> 698e5b3d1dcbfd0a6e3685dece1f5ad26f80bcf1
                 "shasum": ""
             },
             "require": {
                 "guzzlehttp/guzzle": "^7.9",
+<<<<<<< HEAD
                 "illuminate/console": "^10.0|^11.0|^12.0",
                 "illuminate/contracts": "^10.0|^11.0|^12.0",
                 "illuminate/routing": "^10.0|^11.0|^12.0",
@@ -6475,6 +6569,24 @@
                 "orchestra/testbench": "^8.22.0|^9.0|^10.0",
                 "pestphp/pest": "^2.0|^3.0",
                 "phpstan/phpstan": "^2.0"
+=======
+                "illuminate/console": "^11.45.3|^12.41.1",
+                "illuminate/contracts": "^11.45.3|^12.41.1",
+                "illuminate/routing": "^11.45.3|^12.41.1",
+                "illuminate/support": "^11.45.3|^12.41.1",
+                "laravel/mcp": "^0.5.1",
+                "laravel/prompts": "^0.3.10",
+                "laravel/roster": "^0.2.9",
+                "php": "^8.2"
+            },
+            "require-dev": {
+                "laravel/pint": "^1.27.0",
+                "mockery/mockery": "^1.6.12",
+                "orchestra/testbench": "^9.15.0|^10.6",
+                "pestphp/pest": "^2.36.0|^3.8.4|^4.1.5",
+                "phpstan/phpstan": "^2.1.27",
+                "rector/rector": "^2.1"
+>>>>>>> 698e5b3d1dcbfd0a6e3685dece1f5ad26f80bcf1
             },
             "type": "library",
             "extra": {
@@ -6496,7 +6608,11 @@
             "license": [
                 "MIT"
             ],
+<<<<<<< HEAD
             "description": "Laravel Boost accelerates AI-assisted development to generate high-quality, Laravel-specific code.",
+=======
+            "description": "Laravel Boost accelerates AI-assisted development by providing the essential context and structure that AI needs to generate high-quality, Laravel-specific code.",
+>>>>>>> 698e5b3d1dcbfd0a6e3685dece1f5ad26f80bcf1
             "homepage": "https://github.com/laravel/boost",
             "keywords": [
                 "ai",
@@ -6507,6 +6623,7 @@
                 "issues": "https://github.com/laravel/boost/issues",
                 "source": "https://github.com/laravel/boost"
             },
+<<<<<<< HEAD
             "time": "2025-08-16T09:10:03+00:00"
         },
         {
@@ -6536,6 +6653,43 @@
                 "laravel/pint": "^1.14",
                 "orchestra/testbench": "^8.22.0|^9.0|^10.0",
                 "phpstan/phpstan": "^2.0"
+=======
+            "time": "2026-02-06T10:41:29+00:00"
+        },
+        {
+            "name": "laravel/mcp",
+            "version": "v0.5.5",
+            "source": {
+                "type": "git",
+                "url": "https://github.com/laravel/mcp.git",
+                "reference": "b3327bb75fd2327577281e507e2dbc51649513d6"
+            },
+            "dist": {
+                "type": "zip",
+                "url": "https://api.github.com/repos/laravel/mcp/zipball/b3327bb75fd2327577281e507e2dbc51649513d6",
+                "reference": "b3327bb75fd2327577281e507e2dbc51649513d6",
+                "shasum": ""
+            },
+            "require": {
+                "ext-json": "*",
+                "ext-mbstring": "*",
+                "illuminate/console": "^11.45.3|^12.41.1|^13.0",
+                "illuminate/container": "^11.45.3|^12.41.1|^13.0",
+                "illuminate/contracts": "^11.45.3|^12.41.1|^13.0",
+                "illuminate/http": "^11.45.3|^12.41.1|^13.0",
+                "illuminate/json-schema": "^12.41.1|^13.0",
+                "illuminate/routing": "^11.45.3|^12.41.1|^13.0",
+                "illuminate/support": "^11.45.3|^12.41.1|^13.0",
+                "illuminate/validation": "^11.45.3|^12.41.1|^13.0",
+                "php": "^8.2"
+            },
+            "require-dev": {
+                "laravel/pint": "^1.20",
+                "orchestra/testbench": "^9.15|^10.8|^11.0",
+                "pestphp/pest": "^3.8.5|^4.3.2",
+                "phpstan/phpstan": "^2.1.27",
+                "rector/rector": "^2.2.4"
+>>>>>>> 698e5b3d1dcbfd0a6e3685dece1f5ad26f80bcf1
             },
             "type": "library",
             "extra": {
@@ -6551,8 +6705,11 @@
             "autoload": {
                 "psr-4": {
                     "Laravel\\Mcp\\": "src/",
+<<<<<<< HEAD
                     "Workbench\\App\\": "workbench/app/",
                     "Laravel\\Mcp\\Tests\\": "tests/",
+=======
+>>>>>>> 698e5b3d1dcbfd0a6e3685dece1f5ad26f80bcf1
                     "Laravel\\Mcp\\Server\\": "src/Server/"
                 }
             },
@@ -6560,10 +6717,22 @@
             "license": [
                 "MIT"
             ],
+<<<<<<< HEAD
             "description": "The easiest way to add MCP servers to your Laravel app.",
             "homepage": "https://github.com/laravel/mcp",
             "keywords": [
                 "dev",
+=======
+            "authors": [
+                {
+                    "name": "Taylor Otwell",
+                    "email": "taylor@laravel.com"
+                }
+            ],
+            "description": "Rapidly build MCP servers for your Laravel applications.",
+            "homepage": "https://github.com/laravel/mcp",
+            "keywords": [
+>>>>>>> 698e5b3d1dcbfd0a6e3685dece1f5ad26f80bcf1
                 "laravel",
                 "mcp"
             ],
@@ -6571,6 +6740,7 @@
                 "issues": "https://github.com/laravel/mcp/issues",
                 "source": "https://github.com/laravel/mcp"
             },
+<<<<<<< HEAD
             "time": "2025-08-16T09:50:43+00:00"
         },
         {
@@ -6585,6 +6755,22 @@
                 "type": "zip",
                 "url": "https://api.github.com/repos/laravel/pail/zipball/aa71a01c309e7f66bc2ec4fb1a59291b82eb4abf",
                 "reference": "aa71a01c309e7f66bc2ec4fb1a59291b82eb4abf",
+=======
+            "time": "2026-02-05T14:05:18+00:00"
+        },
+        {
+            "name": "laravel/pail",
+            "version": "v1.2.5",
+            "source": {
+                "type": "git",
+                "url": "https://github.com/laravel/pail.git",
+                "reference": "fdb73f5eacf03db576c710d5a00101ba185f2254"
+            },
+            "dist": {
+                "type": "zip",
+                "url": "https://api.github.com/repos/laravel/pail/zipball/fdb73f5eacf03db576c710d5a00101ba185f2254",
+                "reference": "fdb73f5eacf03db576c710d5a00101ba185f2254",
+>>>>>>> 698e5b3d1dcbfd0a6e3685dece1f5ad26f80bcf1
                 "shasum": ""
             },
             "require": {
@@ -6651,6 +6837,7 @@
                 "issues": "https://github.com/laravel/pail/issues",
                 "source": "https://github.com/laravel/pail"
             },
+<<<<<<< HEAD
             "time": "2026-02-09T13:44:54+00:00"
         },
         {
@@ -6665,6 +6852,22 @@
                 "type": "zip",
                 "url": "https://api.github.com/repos/laravel/pint/zipball/54cca2de13790570c7b6f0f94f37896bee4abcb5",
                 "reference": "54cca2de13790570c7b6f0f94f37896bee4abcb5",
+=======
+            "time": "2026-02-04T15:10:32+00:00"
+        },
+        {
+            "name": "laravel/pint",
+            "version": "v1.27.0",
+            "source": {
+                "type": "git",
+                "url": "https://github.com/laravel/pint.git",
+                "reference": "c67b4195b75491e4dfc6b00b1c78b68d86f54c90"
+            },
+            "dist": {
+                "type": "zip",
+                "url": "https://api.github.com/repos/laravel/pint/zipball/c67b4195b75491e4dfc6b00b1c78b68d86f54c90",
+                "reference": "c67b4195b75491e4dfc6b00b1c78b68d86f54c90",
+>>>>>>> 698e5b3d1dcbfd0a6e3685dece1f5ad26f80bcf1
                 "shasum": ""
             },
             "require": {
@@ -6675,6 +6878,7 @@
                 "php": "^8.2.0"
             },
             "require-dev": {
+<<<<<<< HEAD
                 "friendsofphp/php-cs-fixer": "^3.93.1",
                 "illuminate/view": "^12.51.0",
                 "larastan/larastan": "^3.9.2",
@@ -6682,6 +6886,15 @@
                 "mockery/mockery": "^1.6.12",
                 "nunomaduro/termwind": "^2.3.3",
                 "pestphp/pest": "^3.8.5"
+=======
+                "friendsofphp/php-cs-fixer": "^3.92.4",
+                "illuminate/view": "^12.44.0",
+                "larastan/larastan": "^3.8.1",
+                "laravel-zero/framework": "^12.0.4",
+                "mockery/mockery": "^1.6.12",
+                "nunomaduro/termwind": "^2.3.3",
+                "pestphp/pest": "^3.8.4"
+>>>>>>> 698e5b3d1dcbfd0a6e3685dece1f5ad26f80bcf1
             },
             "bin": [
                 "builds/pint"
@@ -6718,6 +6931,7 @@
                 "issues": "https://github.com/laravel/pint/issues",
                 "source": "https://github.com/laravel/pint"
             },
+<<<<<<< HEAD
             "time": "2026-02-10T20:00:20+00:00"
         },
         {
@@ -6732,6 +6946,22 @@
                 "type": "zip",
                 "url": "https://api.github.com/repos/laravel/roster/zipball/67a39bce557a6cb7e7205a2a9d6c464f0e72956f",
                 "reference": "67a39bce557a6cb7e7205a2a9d6c464f0e72956f",
+=======
+            "time": "2026-01-05T16:49:17+00:00"
+        },
+        {
+            "name": "laravel/roster",
+            "version": "v0.2.9",
+            "source": {
+                "type": "git",
+                "url": "https://github.com/laravel/roster.git",
+                "reference": "82bbd0e2de614906811aebdf16b4305956816fa6"
+            },
+            "dist": {
+                "type": "zip",
+                "url": "https://api.github.com/repos/laravel/roster/zipball/82bbd0e2de614906811aebdf16b4305956816fa6",
+                "reference": "82bbd0e2de614906811aebdf16b4305956816fa6",
+>>>>>>> 698e5b3d1dcbfd0a6e3685dece1f5ad26f80bcf1
                 "shasum": ""
             },
             "require": {
@@ -6739,7 +6969,12 @@
                 "illuminate/contracts": "^10.0|^11.0|^12.0",
                 "illuminate/routing": "^10.0|^11.0|^12.0",
                 "illuminate/support": "^10.0|^11.0|^12.0",
+<<<<<<< HEAD
                 "php": "^8.1|^8.2"
+=======
+                "php": "^8.1|^8.2",
+                "symfony/yaml": "^6.4|^7.2"
+>>>>>>> 698e5b3d1dcbfd0a6e3685dece1f5ad26f80bcf1
             },
             "require-dev": {
                 "laravel/pint": "^1.14",
@@ -6778,6 +7013,7 @@
                 "issues": "https://github.com/laravel/roster/issues",
                 "source": "https://github.com/laravel/roster"
             },
+<<<<<<< HEAD
             "time": "2025-07-24T12:31:13+00:00"
         },
         {
@@ -6804,6 +7040,34 @@
             },
             "require-dev": {
                 "orchestra/testbench": "^7.0|^8.0|^9.0|^10.0|^11.0",
+=======
+            "time": "2025-10-20T09:56:46+00:00"
+        },
+        {
+            "name": "laravel/sail",
+            "version": "v1.52.0",
+            "source": {
+                "type": "git",
+                "url": "https://github.com/laravel/sail.git",
+                "reference": "64ac7d8abb2dbcf2b76e61289451bae79066b0b3"
+            },
+            "dist": {
+                "type": "zip",
+                "url": "https://api.github.com/repos/laravel/sail/zipball/64ac7d8abb2dbcf2b76e61289451bae79066b0b3",
+                "reference": "64ac7d8abb2dbcf2b76e61289451bae79066b0b3",
+                "shasum": ""
+            },
+            "require": {
+                "illuminate/console": "^9.52.16|^10.0|^11.0|^12.0",
+                "illuminate/contracts": "^9.52.16|^10.0|^11.0|^12.0",
+                "illuminate/support": "^9.52.16|^10.0|^11.0|^12.0",
+                "php": "^8.0",
+                "symfony/console": "^6.0|^7.0",
+                "symfony/yaml": "^6.0|^7.0"
+            },
+            "require-dev": {
+                "orchestra/testbench": "^7.0|^8.0|^9.0|^10.0",
+>>>>>>> 698e5b3d1dcbfd0a6e3685dece1f5ad26f80bcf1
                 "phpstan/phpstan": "^2.0"
             },
             "bin": [
@@ -6841,7 +7105,11 @@
                 "issues": "https://github.com/laravel/sail/issues",
                 "source": "https://github.com/laravel/sail"
             },
+<<<<<<< HEAD
             "time": "2026-02-06T12:16:02+00:00"
+=======
+            "time": "2026-01-01T02:46:03+00:00"
+>>>>>>> 698e5b3d1dcbfd0a6e3685dece1f5ad26f80bcf1
         },
         {
             "name": "mockery/mockery",
@@ -9289,6 +9557,7 @@
         },
         {
             "name": "symfony/yaml",
+<<<<<<< HEAD
             "version": "v8.0.1",
             "source": {
                 "type": "git",
@@ -9310,6 +9579,30 @@
             },
             "require-dev": {
                 "symfony/console": "^7.4|^8.0"
+=======
+            "version": "v7.4.1",
+            "source": {
+                "type": "git",
+                "url": "https://github.com/symfony/yaml.git",
+                "reference": "24dd4de28d2e3988b311751ac49e684d783e2345"
+            },
+            "dist": {
+                "type": "zip",
+                "url": "https://api.github.com/repos/symfony/yaml/zipball/24dd4de28d2e3988b311751ac49e684d783e2345",
+                "reference": "24dd4de28d2e3988b311751ac49e684d783e2345",
+                "shasum": ""
+            },
+            "require": {
+                "php": ">=8.2",
+                "symfony/deprecation-contracts": "^2.5|^3",
+                "symfony/polyfill-ctype": "^1.8"
+            },
+            "conflict": {
+                "symfony/console": "<6.4"
+            },
+            "require-dev": {
+                "symfony/console": "^6.4|^7.0|^8.0"
+>>>>>>> 698e5b3d1dcbfd0a6e3685dece1f5ad26f80bcf1
             },
             "bin": [
                 "Resources/bin/yaml-lint"
@@ -9340,7 +9633,11 @@
             "description": "Loads and dumps YAML files",
             "homepage": "https://symfony.com",
             "support": {
+<<<<<<< HEAD
                 "source": "https://github.com/symfony/yaml/tree/v8.0.1"
+=======
+                "source": "https://github.com/symfony/yaml/tree/v7.4.1"
+>>>>>>> 698e5b3d1dcbfd0a6e3685dece1f5ad26f80bcf1
             },
             "funding": [
                 {
@@ -9360,7 +9657,11 @@
                     "type": "tidelift"
                 }
             ],
+<<<<<<< HEAD
             "time": "2025-12-04T18:17:06+00:00"
+=======
+            "time": "2025-12-04T18:11:45+00:00"
+>>>>>>> 698e5b3d1dcbfd0a6e3685dece1f5ad26f80bcf1
         },
         {
             "name": "ta-tikoma/phpunit-architecture-test",
